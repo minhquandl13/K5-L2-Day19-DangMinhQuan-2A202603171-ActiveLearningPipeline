@@ -1,0 +1,46 @@
+{
+  "classes": {
+    "car": {
+      "gt": 71,
+      "tp": 71,
+      "fp": 4,
+      "fn": 0,
+      "ap50": 0.9962003936559637,
+      "precision": 0.9466666666666667,
+      "recall": 1.0,
+      "f1": 0.9726027397260274
+    },
+    "truck": {
+      "gt": 14,
+      "tp": 14,
+      "fp": 1,
+      "fn": 0,
+      "ap50": 1.0,
+      "precision": 0.9333333333333333,
+      "recall": 1.0,
+      "f1": 0.9655172413793104
+    },
+    "pedestrian": {
+      "gt": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "ap50": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "map50": 0.998733464551988,
+  "precision": 0.9489795918367347,
+  "recall": 1.0,
+  "f1": 0.9738219895287958,
+  "test_sha256": "f84cad1dbdb12ab0516e9ccbcd889a6c56241f1242fbb7bdfe37d9009e43e858",
+  "test_images": 30,
+  "train_images": 0,
+  "weights": "yolo26n.pt",
+  "versions": {
+    "ultralytics": "8.4.215",
+    "torch": "2.14.1+cu130"
+  }
+}
